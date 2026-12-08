@@ -1,0 +1,6 @@
+{
+  "name": "T.AI STUDIO",
+  "description": "Where Creativity Meets AI. Independent AI creative technology platform, digital products marketplace, learning hub, and creative workspace by Christiana Ekeada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
